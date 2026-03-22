@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mansi Sisodia — Builder, Founder, Business Student</title>
+  <meta name="description" content="Mansi Sisodia — Business student at IIM Bangalore &amp; Mesa School of Business. Founder, builder, creative." />
+  <meta name="author" content="Mansi Sisodia" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav id="navbar" class="navbar">
+    <button class="nav-logo" onclick="scrollToSection('hero')">MANSI SISODIA</button>
+    <ul class="nav-links">
+      <li><button class="nav-link" data-section="about" onclick="scrollToSection('about')">ABOUT</button></li>
+      <li><button class="nav-link" data-section="experience" onclick="scrollToSection('experience')">EXPERIENCE</button></li>
+      <li><button class="nav-link" data-section="projects" onclick="scrollToSection('projects')">PROJECTS</button></li>
+      <li><button class="nav-link" data-section="skills" onclick="scrollToSection('skills')">SKILLS</button></li>
+      <li><button class="nav-link" data-section="contact" onclick="scrollToSection('contact')">CONTACT</button></li>
+    </ul>
+    <button class="nav-hamburger" onclick="openMobileMenu()" aria-label="Open menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu" class="mobile-menu">
+    <button class="mobile-close" onclick="closeMobileMenu()" aria-label="Close menu">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <ul class="mobile-links">
+      <li><button onclick="scrollToSection('about'); closeMobileMenu()">ABOUT</button></li>
+      <li><button onclick="scrollToSection('experience'); closeMobileMenu()">EXPERIENCE</button></li>
+      <li><button onclick="scrollToSection('projects'); closeMobileMenu()">PROJECTS</button></li>
+      <li><button onclick="scrollToSection('skills'); closeMobileMenu()">SKILLS</button></li>
+      <li><button onclick="scrollToSection('contact'); closeMobileMenu()">CONTACT</button></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="hero-photo-mobile">
+      <img src="mansi-portrait.jpg" alt="Mansi Sisodia portrait" class="hero-portrait" />
+    </div>
+    <div class="hero-left">
+      <div class="hero-content">
+        <p class="hero-eyebrow reveal-fade" style="--delay:0.3s">HEY, I'M MANSI</p>
+        <h1 class="hero-heading">
+          <span class="hero-line reveal-fade" style="--delay:0.5s">BUSINESS STUDENT.</span>
+          <span class="hero-line reveal-fade" style="--delay:0.7s">FOUNDER.</span>
+          <span class="hero-line hero-line-gold reveal-fade" style="--delay:0.9s">CREATOR.</span>
+        </h1>
+        <div class="hero-rule reveal-fade" style="--delay:1.2s"></div>
+        <div class="hero-ctas reveal-fade" style="--delay:1.4s">
+          <a href="#projects" class="btn-primary">SEE MY WORK</a>
+          <a href="#contact" class="btn-outline">GET IN TOUCH</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img src="mansi-portrait.jpg" alt="Mansi Sisodia portrait" class="hero-portrait" />
+    </div>
+    <div class="scroll-indicator reveal-fade" style="--delay:1.8s">SCROLL ↓</div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span class="marquee-text">FOUNDER · BUILDER · CREATOR · IIM BANGALORE · MESA SCHOOL OF BUSINESS · ₹1.42L REVENUE · AUTOMATION BUILDER · AD MAD WINNER ·&nbsp;</span>
+      <span class="marquee-text">FOUNDER · BUILDER · CREATOR · IIM BANGALORE · MESA SCHOOL OF BUSINESS · ₹1.42L REVENUE · AUTOMATION BUILDER · AD MAD WINNER ·&nbsp;</span>
+      <span class="marquee-text">FOUNDER · BUILDER · CREATOR · IIM BANGALORE · MESA SCHOOL OF BUSINESS · ₹1.42L REVENUE · AUTOMATION BUILDER · AD MAD WINNER ·&nbsp;</span>
+      <span class="marquee-text">FOUNDER · BUILDER · CREATOR · IIM BANGALORE · MESA SCHOOL OF BUSINESS · ₹1.42L REVENUE · AUTOMATION BUILDER · AD MAD WINNER ·&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section bg-surface">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-heading flip-heading" data-text="EDUCATION">EDUCATION</h2>
+        <div class="header-line"></div>
+      </div>
+      <div class="card-grid">
+        <div class="card reveal" style="--reveal-delay:0ms">
+          <div class="card-inner">
+            <span class="card-date">MAY 2025 — JUN 2029</span>
+            <h3 class="card-title">MESA SCHOOL OF BUSINESS</h3>
+            <p class="card-desc">Undergraduate Program in Business Management &amp; Entrepreneurship</p>
+            <span class="card-badge">CGPA 3.56 / 4.00</span>
+            <div class="card-tags">
+              <span class="card-tag">BYOB: Built Zyerr — ₹1.4L+ revenue</span>
+              <span class="card-tag">BYOP: Built n8n workflow automation</span>
+              <span class="card-tag">BSL: Blue Tokai market research</span>
+            </div>
+          </div>
+        </div>
+        <div class="card reveal" style="--reveal-delay:150ms">
+          <div class="card-inner">
+            <span class="card-date">AUG 2025 — AUG 2028</span>
+            <h3 class="card-title">IIM BANGALORE</h3>
+            <p class="card-desc">Bachelor of Business Administration, Digital Business and Entrepreneurship</p>
+          </div>
+        </div>
+        <div class="card reveal" style="--reveal-delay:300ms">
+          <div class="card-inner">
+            <span class="card-date">2010 — 2023</span>
+            <h3 class="card-title">BALDWIN GIRLS' HIGH SCHOOL</h3>
+            <p class="card-desc">Pre-nursery to Standard 10</p>
+            <div class="card-tags">
+              <span class="card-tag">Volunteering Head</span>
+              <span class="card-tag">Inter-school Events</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section bg-surface">
+    <div class="container" style="text-align:center">
+      <p class="text-label">About Me</p>
+      <h2 class="section-heading-center flip-heading" data-text="WHO IS MANSI?">WHO IS MANSI?</h2>
+      <div class="about-rule"></div>
+      <p class="about-body reveal">
+        I embrace change, lead with curiosity, and get things done. From building a jewellery brand from scratch to winning a live ad competition — I've always believed in learning by doing. Persistent by nature, self-aware by choice, and constantly evolving. That's me.
+      </p>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-heading flip-heading" data-text="PROJECTS">PROJECTS</h2>
+        <div class="header-line"></div>
+      </div>
+      <div class="card-grid">
+        <div class="card reveal" style="--reveal-delay:0ms">
+          <div class="card-inner card-inner-lg">
+            <span class="card-date">LIVE VENTURE · AUG–OCT 2025</span>
+            <h3 class="card-title card-title-lg">ZYERR</h3>
+            <p class="card-desc">Co-founded a 0→1 jewellery brand at Mesa School of Business. Managed end-to-end operations — product sourcing, vendor coordination, offline pop-up stalls, and social media.</p>
+            <p class="card-impact">₹1,42,000 revenue · 2.5 months</p>
+            <div class="pill-row">
+              <span class="pill">B2B Sales</span><span class="pill">Operations</span><span class="pill">Vendor Management</span><span class="pill">Social Media</span>
+            </div>
+          </div>
+        </div>
+        <div class="card reveal" style="--reveal-delay:150ms">
+          <div class="card-inner card-inner-lg">
+            <span class="card-date">PRODUCT BUILD · NOV–DEC 2025</span>
+            <h3 class="card-title card-title-lg">MESA CO-PILOT</h3>
+            <p class="card-desc">Built a workflow automation system integrating Moodle, Google Calendar, and Telegram to send real-time academic notifications to students — assignments, classes, and events.</p>
+            <p class="card-impact">Zero missed updates · 3 platforms integrated</p>
+            <div class="pill-row">
+              <span class="pill">n8n</span><span class="pill">Automation</span><span class="pill">Workflow Design</span><span class="pill">Telegram API</span>
+            </div>
+          </div>
+        </div>
+        <div class="card reveal" style="--reveal-delay:300ms">
+          <div class="card-inner card-inner-lg">
+            <span class="card-date">MARKET RESEARCH · JAN–FEB 2026</span>
+            <h3 class="card-title card-title-lg">BLUE TOKAI</h3>
+            <p class="card-desc">Deep-dived into the Indian specialty coffee market — analyzed Blue Tokai's competitive positioning, business model, customer experience strategy, and explored expansion into fitness and wellness.</p>
+            <p class="card-impact">Market analysis · Wellness expansion strategy</p>
+            <div class="pill-row">
+              <span class="pill">Market Research</span><span class="pill">Competitive Analysis</span><span class="pill">Consumer Insights</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE & WINS -->
+  <section id="experience" class="section bg-surface">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-heading flip-heading" data-text="EXPERIENCE & WINS">EXPERIENCE &amp; WINS</h2>
+        <div class="header-line"></div>
+      </div>
+      <div class="exp-grid">
+        <div class="exp-left reveal" style="--reveal-delay:0ms">
+          <span class="text-label" style="display:block;margin-bottom:40px">EXPERIENCE</span>
+          <div class="exp-timeline">
+            <span class="card-date">NOV 2025</span>
+            <h3 class="exp-role">SOCIAL MEDIA &amp; OPERATIONS INTERN</h3>
+            <p class="exp-company">THE THRIFT STORE · BENGALURU</p>
+            <ul class="exp-list">
+              <li><span class="exp-dot">·</span>Created Instagram Reels and social media content to promote products</li>
+              <li><span class="exp-dot">·</span>Shot product photos for the website and social platforms</li>
+              <li><span class="exp-dot">·</span>Assisted in packaging and order fulfillment operations</li>
+            </ul>
+          </div>
+        </div>
+        <div class="exp-right reveal" style="--reveal-delay:150ms">
+          <span class="text-label" style="display:block;margin-bottom:40px">AWARDS &amp; RECOGNITION</span>
+          <div class="award-card">
+            <span class="award-badge">1ST PLACE</span>
+            <h4 class="award-title">Ad Mad Live — Advertising Competition</h4>
+            <p class="award-desc">Repositioned a brand for a new target audience. Developed concept, messaging, and creative direction for a live ad campaign.</p>
+          </div>
+          <div class="award-card" style="margin-top:24px">
+            <span class="award-badge">LEADERSHIP</span>
+            <h4 class="award-title">Volunteering Head — Baldwin Girls' High School</h4>
+            <p class="award-desc">Coordinated volunteers across multiple school events. Managed teams, assigned responsibilities, and handled inter-school event logistics.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-heading flip-heading" data-text="WHAT I BRING">WHAT I BRING</h2>
+        <div class="header-line"></div>
+      </div>
+      <div class="skills-grid">
+        <div class="reveal" style="--reveal-delay:0ms">
+          <span class="text-label" style="display:block;margin-bottom:32px">TECHNICAL TOOLS</span>
+          <div class="skill-chips">
+            <span class="skill-chip">n8n</span><span class="skill-chip">Google Sheets</span><span class="skill-chip">Lovable</span><span class="skill-chip">Langflow</span><span class="skill-chip">Suno.ai</span><span class="skill-chip">Java</span><span class="skill-chip">C++</span>
+          </div>
+        </div>
+        <div class="reveal" style="--reveal-delay:200ms">
+          <span class="text-label" style="display:block;margin-bottom:32px">SOFT SKILLS</span>
+          <div class="skill-chips">
+            <span class="skill-chip skill-chip-filled">Creativity</span><span class="skill-chip skill-chip-filled">Leadership</span><span class="skill-chip skill-chip-filled">Curiosity &amp; Learning</span><span class="skill-chip skill-chip-filled">Collaboration</span><span class="skill-chip skill-chip-filled">Communication</span>
+          </div>
+        </div>
+        <div class="reveal" style="--reveal-delay:400ms">
+          <span class="text-label" style="display:block;margin-bottom:32px">CURRENTLY INTO</span>
+          <ul class="exploring-list">
+            <li><span class="arrow">→</span>Startup Building</li>
+            <li><span class="arrow">→</span>Digital Marketing</li>
+            <li><span class="arrow">→</span>Automation &amp; AI</li>
+            <li><span class="arrow">→</span>Brand Strategy</li>
+            <li><span class="arrow">→</span>Specialty Coffee Market</li>
+          </ul>
+        </div>
+      </div>
+      <div class="languages-strip">ENGLISH · HINDI · KANNADA (BASIC)</div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section bg-surface" style="padding-bottom:80px">
+    <div class="container">
+      <div class="reveal" style="--reveal-delay:0ms">
+        <div class="section-header" style="margin-bottom:24px">
+          <h2 class="section-heading flip-heading" data-text="LET'S TALK">LET'S TALK</h2>
+          <div class="header-line"></div>
+        </div>
+        <p class="contact-intro">Always up for interesting conversations — startups, ideas, collabs, or just a good chat. Drop me a line anytime.</p>
+      </div>
+      <div class="reveal" style="--reveal-delay:100ms">
+        <div class="contact-row"><span class="contact-label">EMAIL</span><div class="contact-divider"></div><a href="mailto:mansi_sisodia@ug29.mesaschool.co" class="contact-value">mansi_sisodia@ug29.mesaschool.co</a></div>
+        <div class="contact-row"><span class="contact-label">PHONE</span><div class="contact-divider"></div><span class="contact-value">+91-9686329310</span></div>
+        <div class="contact-row contact-row-last"><span class="contact-label">LINKEDIN</span><div class="contact-divider"></div><a href="https://linkedin.com/in/mansi-sisodia" target="_blank" rel="noopener noreferrer" class="contact-value">linkedin.com/in/mansi-sisodia</a></div>
+      </div>
+      <div class="reveal" style="--reveal-delay:200ms;margin-top:48px">
+        <a href="mailto:mansi_sisodia@ug29.mesaschool.co" class="btn-primary btn-primary-lg">DROP ME A LINE</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-name">MANSI SISODIA · 2025</span>
+      <div class="footer-links">
+        <a href="https://linkedin.com/in/mansi-sisodia" target="_blank" rel="noopener noreferrer">LI</a>
+        <a href="#">IG</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button id="back-to-top" class="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ TOP</button>
+
+  <script>
+    /* Smooth scroll */
+    function scrollToSection(id) {
+      var el = document.getElementById(id);
+      if (el) el.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    /* Navbar scroll effect */
+    var navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', function () {
+      if (window.scrollY > 60) {
+        navbar.classList.add('navbar-scrolled');
+      } else {
+        navbar.classList.remove('navbar-scrolled');
+      }
+    }, { passive: true });
+
+    /* Active nav link */
+    var sections = ['hero','about','experience','projects','skills','contact'];
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          document.querySelectorAll('.nav-link').forEach(function (btn) {
+            btn.classList.toggle('nav-link-active', btn.dataset.section === entry.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    sections.forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) observer.observe(el);
+    });
+
+    /* Mobile menu */
+    function openMobileMenu() {
+      document.getElementById('mobile-menu').classList.add('mobile-menu-open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeMobileMenu() {
+      document.getElementById('mobile-menu').classList.remove('mobile-menu-open');
+      document.body.style.overflow = '';
+    }
+
+    /* Back to top */
+    var btt = document.getElementById('back-to-top');
+    window.addEventListener('scroll', function () {
+      btt.style.opacity = window.scrollY > 400 ? '1' : '0';
+      btt.style.pointerEvents = window.scrollY > 400 ? 'auto' : 'none';
+    }, { passive: true });
+
+    /* Scroll reveal */
+    var revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          var delay = getComputedStyle(entry.target).getPropertyValue('--reveal-delay') || '0ms';
+          entry.target.style.transitionDelay = delay;
+          entry.target.classList.add('revealed');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -10% 0px' });
+    document.querySelectorAll('.reveal').forEach(function (el) { revealObserver.observe(el); });
+
+    /* Flip heading animation */
+    var flipObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('flip-visible');
+          flipObserver.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '-80px' });
+    document.querySelectorAll('.flip-heading').forEach(function (el) {
+      var text = el.dataset.text || el.textContent;
+      el.innerHTML = '';
+      text.split('').forEach(function (ch, i) {
+        var span = document.createElement('span');
+        span.className = 'flip-char';
+        span.style.animationDelay = (i * 0.06) + 's';
+        span.textContent = ch === ' ' ? '\u00A0' : ch;
+        el.appendChild(span);
+      });
+      flipObserver.observe(el);
+    });
+
+    /* Hero entrance */
+    window.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('.reveal-fade').forEach(function (el) {
+        var d = getComputedStyle(el).getPropertyValue('--delay') || '0s';
+        el.style.animationDelay = d;
+        el.classList.add('reveal-fade-visible');
+      });
+    });
+  </script>
+</body>
+</html>
